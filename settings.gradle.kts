@@ -10,25 +10,7 @@ plugins {
     //id("org.gradle.toolchains.foojay-resolver-convention") version "0.10.0"
 }
 
-dependencyLocking {
-    lockAllConfigurations()
-}
 
-repositories {
-    mavenLocal()
-    maven {
-        url = uri("https://repo.maven.apache.org/maven2/")
-    }
-}
-
-dependencies {
-    api(libs.com.h2database.h2)
-    api(libs.org.apache.commons.commons.dbcp2)
-    api(libs.com.lowagie.itext)
-    api(libs.org.codehaus.mojo.exec.maven.plugin)
-    api(libs.javax.servlet.javax.servlet.api)
-    testImplementation(libs.junit.junit)
-}
 
 rootProject.name = "minikot"
 include("app")
